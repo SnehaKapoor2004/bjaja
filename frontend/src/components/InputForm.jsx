@@ -24,10 +24,10 @@ function InputForm() {
         };
       }
 
-      const res = await axios.post(
-        "http://localhost:5000/bfhl",
-        payload
-      );
+  const res = await axios.post(
+  "https://bfhl-backend-k7o1.onrender.com/bfhl",
+  payload
+);
 
       setResult(res.data);
     } catch (error) {
